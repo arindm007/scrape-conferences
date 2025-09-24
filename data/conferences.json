@@ -1,0 +1,59 @@
+[
+  {
+    "conference": "NeurIPS",
+    "year": "2025",
+    "website": "https://neurips.cc/Conferences/2025/CallForPapers",
+    "dates": {
+      "abstract_deadline": "There is a mandatory abstract submission deadline on May 11, 2025, four days before full paper submissions are due. While it will be possible to edit the title and abstract until the full paper submission deadline, submissions with \"placeholder\" abstracts that are rewritten for the full submission risk being removed without consideration. This includes titles and abstracts that either provide little or no semantic information (e.g., \"We provide a new semi-supervised learning method.\") or describe a substantively different claimed contribution. After the abstract deadline, adding or removing authors is not allowed, but listed authors can potentially be reordered before the submission deadline.",
+      "submission_deadline": "For the purpose of the reviewing process, papers that appeared online after March 1st, 2025 will generally be considered \"contemporaneous\" in the sense that the submission will not be rejected on the basis of the comparison to contemporaneous work. Authors are still expected to cite and discuss contemporaneous work and perform empirical comparisons to the degree feasible. Any paper that influenced the submission is considered prior work and must be cited and discussed as such. Submissions that are very similar to contemporaneous work will undergo additional scrutiny to prevent cases of plagiarism and missing credit to prior work.",
+      "notification": "Author notification: Sep 18, 2025 AoE",
+      "conference_end": "Each paper may designate up to one (1) NeurIPS.cc account email address of a corresponding student author who confirms that they would need the support to attend the conference, and agrees to volunteer if they get selected. To be considered for Financial the student will also need to fill out the Financial Aid application when it becomes available."
+    }
+  },
+  {
+    "conference": "ICML",
+    "year": "2025",
+    "website": "https://icml.cc/Conferences/2025/CallForPapers",
+    "dates": {
+      "submission_deadline": "Full paper submission deadline: January 30, 2025 AoE (Jan 31 2025 12 Noon UTC-0).",
+      "abstract_deadline": "Abstracts and papers can be submitted through OpenReview: https://openreview.net/group?id=ICML.cc/2025/Conference Note: position papers should be submitted through a separate OpenReview site, as outlined in the Call for Position Papers.**OpenReview: All authors must have an OpenReview account. It is strongly recommended that you sign-up for OpenReview (or associate your existing account) with an institutional email. If you sign up for OpenReview with an institutional email your account will be activated immediately; otherwise it can take up to 2 weeks for your account to be activated."
+    }
+  },
+  {
+    "conference": "ICLR",
+    "year": "2025",
+    "website": "https://iclr.cc/Conferences/2025/CallForPapers",
+    "dates": {
+      "abstract_deadline": "All authors will be notified to register as reviewers after the abstract deadline. If none of the authors are registered as a reviewer, it will result in desk rejection for the paper. The program chairs may grant exceptions on a case-by-case basis.",
+      "submission_deadline": "All authors who are on 3 or more papers must serve as a reviewer for at least 6 papers. Authors in this category that fail to finish reviews by rebuttal stage may have their paper submissions desk rejected. Authors are exempt from the reviewing requirement if they are serving as an AC, SAC, or another organizing chair for ICLR 2025.",
+      "notification": "After discussion there will be an internal discussion period amongst reviewers and ACs with the aim of summarizing the review process, after which acceptance decisions are made. Papers that are not accepted will be considered non-archival, and may be submitted elsewhere (modified or not), although the OpenReview site will maintain the reviews, the comments, and links to the versions submitted to ICLR.",
+      "conference_end": "To allow citation of papers that are under review at ICLR2025, OpenReview provides BibTeX entries that do not list the authors, but does give the title, year and url. Author names are revealed at the end of the conference."
+    }
+  },
+  {
+    "conference": "CVPR",
+    "year": "2025",
+    "website": "https://cvpr.thecvf.com/Conferences/2025",
+    "dates": {}
+  },
+  {
+    "conference": "KDD",
+    "year": "2025",
+    "website": "https://kdd.org/kdd2025/calls/view/call-for-research-papers",
+    "dates": {}
+  },
+  {
+    "conference": "WWW",
+    "year": "2025",
+    "website": "https://www2025.thewebconf.org/calls/papers/",
+    "dates": {
+      "notification": "HomeAboutThe Web ConferenceCode of ConductCallsResearch TracksIndustry TrackWeb4GoodWorkshopsTutorials TrackShort PapersDemo TrackResource TrackHistory of the WebPhD SymposiumCompetition TrackSeoul Test of Time AwardArtifact BadgingWorkshop Fast-trackEmerging World TrackCall for VolunteersAcceptedAccepted CompetitionsAccepted WorkshopsAccepted TutorialsProgram OverviewFull ScheduleKeynotesFeatured Invited SpeakersPoster SessionHealth Day ProgramSocial ProgramSpecial EventAttendingRegistrationAccommodationRegistration PolicyVisa InformationLocation & VenueWhy Visit SydneyContact Us Student Travel AwardWomen in Web Award SIGWEB Fair Access GrantPresentation GuidelineSydney for WWW2025To WWW2025 BanquetOrganizationOrganizing CommitteeProgram CommitteeTrack ChairsSponsorsSponsorsBecome a SponsorBecome an ExhibitorMoreHomeAboutThe Web ConferenceCode of ConductCallsResearch TracksIndustry TrackWeb4GoodWorkshopsTutorials TrackShort PapersDemo TrackResource TrackHistory of the WebPhD SymposiumCompetition TrackSeoul Test of Time AwardArtifact BadgingWorkshop Fast-trackEmerging World TrackCall for VolunteersAcceptedAccepted CompetitionsAccepted WorkshopsAccepted TutorialsProgram OverviewFull ScheduleKeynotesFeatured Invited SpeakersPoster SessionHealth Day ProgramSocial ProgramSpecial EventAttendingRegistrationAccommodationRegistration PolicyVisa InformationLocation & VenueWhy Visit SydneyContact Us Student Travel AwardWomen in Web Award SIGWEB Fair Access GrantPresentation GuidelineSydney for WWW2025To WWW2025 BanquetOrganizationOrganizing CommitteeProgram CommitteeTrack ChairsSponsorsSponsorsBecome a SponsorBecome an ExhibitorHomeAboutThe Web ConferenceCode of ConductCallsResearch TracksIndustry TrackWeb4GoodWorkshopsTutorials TrackShort PapersDemo TrackResource TrackHistory of the WebPhD SymposiumCompetition TrackSeoul Test of Time AwardArtifact BadgingWorkshop Fast-trackEmerging World TrackCall for VolunteersAcceptedAccepted CompetitionsAccepted WorkshopsAccepted TutorialsProgram OverviewFull ScheduleKeynotesFeatured Invited SpeakersPoster SessionHealth Day ProgramSocial ProgramSpecial EventAttendingRegistrationAccommodationRegistration PolicyVisa InformationLocation & VenueWhy Visit SydneyContact Us Student Travel AwardWomen in Web Award SIGWEB Fair Access GrantPresentation GuidelineSydney for WWW2025To WWW2025 BanquetOrganizationOrganizing CommitteeProgram CommitteeTrack ChairsSponsorsSponsorsBecome a SponsorBecome an Exhibitor   Page Not FoundWe can’t seem to find the page you’re looking for.Go To Home Page   The ACM Web Conference 2025 is  organized by the Faculty of Engineering and IT at University of Technology Sydney.   This website uses cookies.We use cookies to analyze website traffic and optimize your website experience. By accepting our use of cookies, your data will be aggregated with all other user data.Accept"
+    }
+  },
+  {
+    "conference": "ACL",
+    "year": "2025",
+    "website": "https://2025.aclweb.org/calls/papers/",
+    "dates": {}
+  }
+]
